@@ -13,3 +13,5 @@ PCB Gerber format
 [pcb_download](https://dl.dropboxusercontent.com/u/55096258/Github/Clock/PCB_CLOCK_20131118.zip)
 ![PCB Clock](https://dl.dropboxusercontent.com/u/55096258/Github/Clock/PhotoSlides.png)
  
+real video release
+https://www.youtube.com/watch?v=7xwmAovFiZE
