@@ -10,7 +10,7 @@
 
 PCB Gerber format
 
-![PCB](https://www.dropbox.com/s/5vhmnnk3g5vlqvc/%D0%A4%D0%BE%D1%82%D0%BE%D0%A1%D0%BB%D0%BE%D0%B8.png?dl=0)
+![PCB](https://github.com/mollex/avrclock/blob/gs_clock_mega328/PCB/PCB.png)
 
 [pcb_download]([https://www.dropbox.com/s/es7katn1dgwc4y9/%D0%9F%D0%9F_%D0%A7%D0%B0%D1%81%D1%8B_20131118.zip?dl=0](Gerber.zip))
 
