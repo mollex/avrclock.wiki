@@ -12,7 +12,7 @@ PCB Gerber format
 
 ![PCB](https://github.com/mollex/avrclock/blob/gs_clock_mega328/PCB/PCB.png)
 
-[pcb_download]([https://www.dropbox.com/s/es7katn1dgwc4y9/%D0%9F%D0%9F_%D0%A7%D0%B0%D1%81%D1%8B_20131118.zip?dl=0](Gerber.zip))
+[pcb_download]([https://github.com/mollex/avrclock/blob/gs_clock_mega328/PCB/Gerber_20131118.zip](Gerber.zip))
 
  
 real video release
