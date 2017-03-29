@@ -1,4 +1,5 @@
 **ARDUINO clock for module P10**
+![Schematic ](https://github.com/mollex/avrclock/blob/gs_clock_mega328/PCB/arduino_clock_shematic.png)
 
 1. Atmega328P
 2. IN74HC245A
