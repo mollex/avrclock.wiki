@@ -1,5 +1,5 @@
 **ARDUINO clock for module P10**
-![Schematic ](http://github.com/mollex/avrclock/blob/gs_clock_mega328/PCB/arduino_clock_shematic.png)
+![Schematic ](https://github.com/mollex/avrclock/blob/gs_clock_mega328/PCB/arduino_clock_shematic.png)
 
 1. Atmega328P
 2. IN74HC245A
@@ -11,7 +11,7 @@
 
 PCB Gerber format
 
-![PCB](http://github.com/mollex/avrclock/blob/gs_clock_mega328/PCB/PCB.png)
+![PCB](https://github.com/mollex/avrclock/blob/gs_clock_mega328/PCB/PCB.png)
 [Gerber](http://github.com/mollex/avrclock/blob/gs_clock_mega328/PCB/Gerber_20131118.zip)
 
  
